@@ -3,6 +3,8 @@
 - [[Home]]
 - [[How to Cite]]
 - [[Methodology]]
+- [[The Datasets]]
+- [[Governance]]
 
 **The record**
 - [Flagship repository](https://github.com/culturetechlens/culturetechlens)
